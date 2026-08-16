@@ -1,0 +1,33 @@
+graph TD
+    subgraph "Perceptual Layer (Market & Property Data)"
+        A[MLS/Broker APIs] --> B[Data Ingestion Agent]
+        C[Zoning & Compliance DB] --> B
+        D[Foot Traffic & Geo Data] --> B
+    end
+
+    subgraph "Cognitive Layer (The 9 Pillars of Due Diligence)"
+        B --> E[Financial Auditor Agent]
+        B --> F[Geospatial Intelligence Agent]
+        B --> G[Compliance & Physical Integrity Agent]
+        B --> H[Strategy & Exit Planner Agent]
+    end
+
+    subgraph "Action Layer (Execution & Negotiation)"
+        E --> I[Risk-Adjusted Offer Agent]
+        F --> I
+        G --> I
+        H --> I
+        I --> J[Automated Document Generation]
+        I --> K[Expert Liaison Agent]
+    end
+
+    subgraph "Governance & Oversight"
+        L[Human Approval Gate] --> I
+        M[Deontic Safety Principles] --> I
+    end
+
+    style E fill:#3b82f6,stroke:#1e40af,color:#fff
+    style F fill:#3b82f6,stroke:#1e40af,color:#fff
+    style G fill:#3b82f6,stroke:#1e40af,color:#fff
+    style H fill:#3b82f6,stroke:#1e40af,color:#fff
+    style L fill:#ef4444,stroke:#991b1b,color:#fff
