@@ -9,19 +9,19 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Status: Production Ready](https://img.shields.io/badge/Status-Production%20Ready-success?style=for-the-badge)]()
 
-**Stop performing due diligence manually.** Welcome to **Real Estate AI Agent Framework (RE-AAF)**, an institutional-grade multi-agent framework designed to automate the entire lifecycle of commercial property acquisition, from financial auditing to exit strategy planning.
+**Stop performing due diligence manually.** Welcome to **Real Estate AI Agent Framework (RE-AAF)**, an institutional-grade multi-agent framework designed to automate the entire lifecycle of commercial property acquisition, from financial auditing to strategic asset management.
 
 </div>
 
 ---
 
-## ⚡ The Shift: From Manual Checklists to Autonomous Agents
+## ⚡ The Strategic Value Proposition: Beyond Due Diligence
 
-Manual commercial real estate due diligence is slow, fragmented, and prone to oversight. The **RE-AAF** framework transforms traditional acquisition workflows into dynamic, interconnected AI agents that execute complex tasks with absolute precision and speed.
+Acquiring commercial real estate is not merely an operational decision; it is the cornerstone of corporate financial sovereignty. RE-AAF incorporates the four foundational pillars of property ownership—**Equity Accumulation**, **Operational Control**, **Multi-Tenant Yield Generation**, and **Tax Optimization**—into its autonomous decision engine.
 
 <div align="center">
-  <img src="assets/architecture.png" alt="RE-AAF Architecture" width="90%"/>
-  <p><em>Figure 1: Modular architecture mapping the core pillars of real estate due diligence to autonomous AI agents.</em></p>
+  <img src="assets/equity_vs_rent.png" alt="Equity vs Rent Projections" width="85%"/>
+  <p><em>Figure 1: 10-Year Financial Impact modeling cumulative rent expense versus autonomous property equity and asset appreciation.</em></p>
 </div>
 
 ---
@@ -40,6 +40,7 @@ RE-AAF organizes its capabilities into specialized agents, each responsible for 
 | **Compliance** | **ADA Compliance Agent** | Scans architectural requirements for federal accessibility compliance and estimates retrofit costs. |
 | **Risk** | **Economic Stress Tester** | Simulates multi-variable scenarios including interest rate hikes, tax re-assessments, and vacancy downturns. |
 | **Negotiation** | **Offer Optimization Agent** | Analyzes historical comps and property transaction history to formulate risk-adjusted bids. |
+| **Yield & Equity** | **Asset Optimization Agent** | Evaluates multi-tenant rental yield potential, depreciation schedules, and equity growth trajectories. |
 
 ---
 
@@ -54,15 +55,6 @@ The RE-AAF framework reduces the time required for comprehensive commercial due 
 
 ---
 
-## 🔄 The Autonomous Due Diligence Loop
-
-1. **Ingest:** Perceptual agents consume MLS data, municipal zoning databases, and geospatial telemetry.
-2. **Analyze:** Cognitive agents perform multi-perspective audits across all core commercial pillars.
-3. **Verify:** Governance gates enforce federal compliance, zoning laws, and internal risk tolerance thresholds.
-4. **Negotiate:** Action agents generate risk-adjusted offers and coordinate executive sign-off.
-
----
-
 ## 📂 Repository Structure
 
 ```text
@@ -71,6 +63,7 @@ real-estate-agent-framework/
 ├── assets/
 │   ├── architecture.png
 │   ├── efficiency_benchmark.png
+│   ├── equity_vs_rent.png
 │   └── re-aaf-banner.png
 ├── docs/
 │   ├── agent_specifications.md
